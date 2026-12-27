@@ -1,0 +1,8 @@
+Alat pihak ketiga yang dipakai editor video Cinephile Grup
+
+mediabunny.js, aac.js, mp3.js   Mediabunny, Vanilagy dan kontributor, MPL-2.0, https://github.com/Vanilagy/mediabunny
+                                aac.js memuat FFmpeg (LGPL-2.1). mp3.js memuat LAME (LGPL).
+rnnoise.wasm                    RNNoise, Jean-Marc Valin dan Mozilla, BSD-3-Clause, disusun oleh Jitsi (Apache-2.0)
+selfie/                         MediaPipe Selfie Segmentation, Google, Apache-2.0
+huruf/                          Huruf dari Google Fonts lewat Fontsource, SIL Open Font License 1.1
+                                (Permanent Marker, Special Elite, Satisfy: Apache-2.0)
