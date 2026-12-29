@@ -1,0 +1,7 @@
+Pendengar perintah suara editor video Cinephile Grup. Semuanya jalan di perangkat pengguna.
+
+cepat/, teliti/         Whisper tiny dan base, OpenAI, MIT, https://github.com/openai/whisper
+                        Diubah ke ONNX oleh sherpa-onnx (k2-fsa, Apache-2.0), lalu kosakatanya dipangkas dan diringkas untuk editor ini
+kata.json               Kosakata Whisper yang tersisa, OpenAI, MIT
+bahasa.json             Susunan kata perintah editor ini
+ort*.js, ort.wasm       ONNX Runtime Web, Microsoft, MIT, https://github.com/microsoft/onnxruntime
