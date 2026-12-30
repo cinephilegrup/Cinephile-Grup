@@ -1,5 +1,5 @@
 /* Skrip latar Cinephile Grup: web tetap terbuka walau internet putus. */
-const V='cg-8eb78e548b',INTI=['./','manifest.webmanifest','ikon-192.png','ikon-512.png'];
+const V='cg-2143e709c0',INTI=['./','manifest.webmanifest','ikon-192.png','ikon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>Promise.all(INTI.map(u=>c.add(new Request(u,{cache:'reload'})).catch(()=>{})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{const L=(await caches.keys()).filter(k=>k.startsWith('cg-')&&k!==V);await Promise.all(L.map(k=>caches.delete(k)));await self.clients.claim();if(L.length)for(const c of await self.clients.matchAll({type:'window'}))c.postMessage({versi:'13.0'})})()));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);
